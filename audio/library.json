@@ -1,6 +1,36 @@
 { 
 "audio_folder": "../audio",
 "playlists": [{ 
+	"playlist_name": "2025 Christmas Concert",
+	"date": "2025-12-14",
+	"folder": "",
+	"program": "2025_christmas.html",
+	"download": "",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": []
+},{ 
+	"playlist_name": "2022 Spring Concert",
+	"date": "2022-05-07",
+	"folder": "",
+	"program": "2022_spring.html",
+	"download": "",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": []
+},{ 
+	"playlist_name": "2021 Christmas Concert",
+	"date": "2021-12-19",
+	"folder": "",
+	"program": "2021_christmas.html",
+	"download": "",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": []
+},{ 
 	"playlist_name": "2019 Christmas Concert",
 	"date": "2019-12-15",
 	"folder": "2019_christmas",
@@ -103,6 +133,16 @@
 	]},
 	
 	{ 
+	"playlist_name": "2019 Crèche Concert",
+	"date": "2019-12-08",
+	"folder": "",
+	"program": "2019_creche.html",
+	"download": "",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": []
+},{ 
 	"playlist_name": "2019 Fall Concert",
 	"date": "2019-10-12",
 	"folder": "2019_fall",
