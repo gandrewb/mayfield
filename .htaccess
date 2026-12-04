@@ -1,4 +1,9 @@
 RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www.mayfieldsingers.org [NC]
+RewriteRule ^(.*)$ https://mayfieldsingers.org/$1 [L,R=301]   #Forces non-www url
 
 RewriteCond    %{HTTPS}  off
-RewriteRule    ^(.*)$    https://mayfieldsingers.org/$1    [R,L]   #Forces https for secure payments
+RewriteRule    ^(.*)$    https://mayfieldsingers.org/$1    [L,R=301]   #Forces https for secure payments
+AddHandler application/x-httpd-alt-php74 .php
+
+DirectoryIndex index.html index.php index.cgi index.pl index.htm index.shtml default.htm default.html

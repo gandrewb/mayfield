@@ -1,11 +1,890 @@
 { 
 "audio_folder": "../audio",
 "playlists": [{ 
+	"playlist_name": "2019 Christmas Concert",
+	"date": "2019-12-15",
+	"folder": "2019_christmas",
+	"program": "2019_christmas.html",
+	"download": "2019_christmas.zip",
+	"photo": "",
+	"video": "https://www.youtube.com/watch?v=rbP6-Zn0cCg",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "O Come, All Ye Faithful",
+			"filename": "o_come_all_ye_faithful.mp3",
+			"make_public": true
+		},
+		{
+			"title": "There Is No Rose of Such Virtue",
+			"filename": "there_is_no_rose_of_such_virtue.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Spotless Rose",
+			"filename": "a_spotless_rose.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Three Kings of Orient",
+			"filename": "three_kings_of_orient.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Out of the Orient Crystal Skies",
+			"filename": "out_of_the_orient_crystal_skies.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Flösst, mein Heiland, from Christmas Oratorio",
+			"filename": "floesst_mein_heiland_from_christmas_oratorio.mp3",
+			"make_public": true
+		},
+		{
+			"title": "What Sweeter Music",
+			"filename": "what_sweeter_music.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Candlelight Carol",
+			"filename": "candlelight_carol.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Carol of the Bells",
+			"filename": "carol_of_the_bells.mp3",
+			"make_public": true
+		},
+		{
+			"title": "What Child Is This?",
+			"filename": "what_child_is_this.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Snow, from White Christmas",
+			"filename": "snow_from_white_christmas.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Christmas Time Is Here, from A Charlie Brown Christmas",
+			"filename": "christmas_time_is_here.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Sleigh Ride",
+			"filename": "sleigh_ride.mp3",
+			"make_public": true
+		},
+		{
+			"title": "It Came upon the Midnight Clear",
+			"filename": "it_came_upon_the_midnight_clear.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Bring a Torch, Jeannette, Isabella",
+			"filename": "bring_a_torch_jeannette_isabella.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Infant Holy, Infant Lowly",
+			"filename": "infant_holy_infant_lowly.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Angels We Have Heard on High",
+			"filename": "angels_we_have_heard_on_high.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Silent Night",
+			"filename": "silent_night.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
+	"playlist_name": "2019 Fall Concert",
+	"date": "2019-10-12",
+	"folder": "2019_fall",
+	"program": "2019_fall.html",
+	"download": "2019_fall.zip",
+	"photo": "",
+	"video": "https://www.youtube.com/watch?v=nAfMldDSt4w",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Zion's Walls",
+			"filename": "zions_walls.mp3",
+			"make_public": true
+		},
+		{
+			"title": "At the River",
+			"filename": "at_the_river.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Ching-A-Ring Chaw",
+			"filename": "ching_a_ring_chaw.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Love Is Little",
+			"filename": "love_is_little.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Simple Gifts",
+			"filename": "simple_gifts.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Not One Sparrow Is Forgotten ",
+			"filename": "not_one_sparrow_is_forgotten.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Prayer of the Middle Ages",
+			"filename": "a_prayer_of_the_middle_ages.mp3",
+			"make_public": true
+		},
+		{
+			"title": "With a Lily in Your Hand",
+			"filename": "with_a_lilly_in_your_hand.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Animal Crackers: The Panther",
+			"filename": "animal_crackers_the_panther.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Animal Crackers: The Cow",
+			"filename": "animal_crackers_the_cow.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Animal Crackers: The Firefly",
+			"filename": "animal_crackers_the_firefly.mp3",
+			"make_public": true
+		},
+		{
+			"title": "This Marriage",
+			"filename": "this_marriage.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lida Rose/Will I Ever Tell You",
+			"filename": "lida_rose_will_i_ever_tell_you.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Till There Was You",
+			"filename": "till_there_was_you.mp3",
+			"make_public": true
+		},
+		{
+			"title": "His Eye Is on the Sparrow",
+			"filename": "his_eye_is_on_the_sparrow.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Shenandoah",
+			"filename": "shenandoah.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Homeward Bound",
+			"filename": "homeward_bound.mp3",
+			"make_public": true
+		},
+		{
+			"title": "I Believe This Is Jesus",
+			"filename": "i_believe_this_is_jesus.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lord, I Want to Be a Christian",
+			"filename": "lord_i_want_to_be_a_christian.mp3",
+			"make_public": true
+		},
+		{
+			"title": "I Can Tell the World",
+			"filename": "i_can_tell_the_world.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Morning Trumpet",
+			"filename": "the_morning_trumpet.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The King of Love My Shepherd Is",
+			"filename": "the_king_of_love_my_shepherd_is.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Let Me Fly",
+			"filename": "let_me_fly.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
+	"playlist_name": "2019 Spring Concert",
+	"date": "2019-04-13",
+	"folder": "2019_spring",
+	"program": "2019_spring.html",
+	"download": "2019_spring.zip",
+	"photo": "mayfield_singers_portrait_spring2019_l.jpg",
+	"video": "https://www.youtube.com/watch?v=Vr_Vfqekqdw",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Psalm 150: O Praise God in His Holiness",
+			"filename": "o_praise_god_in_his_holiness.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Alleluia",
+			"filename": "alleluia.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Sing Joyfully",
+			"filename": "sing_joyfully.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Oh! Had I Jubal’s Lyre",
+			"filename": "oh_had_i_jubals_lyre.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Canticum novum",
+			"filename": "canticum_novum.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Wie lieblich sind deine Wohnungen",
+			"filename": "wie_lieblich_sind_deine_wohnungen.mp3",
+			"make_public": false
+		},
+		{
+			"title": "A Prayer of the Middle Ages",
+			"filename": "a_prayer_of_the_middle_ages.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Down to the River to Pray",
+			"filename": "down_to_the_river_to_pray.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Praise to the Lord, the Almighty",
+			"filename": "praise_to_the_lord_the_almighty.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Ave verum corpus",
+			"filename": "ave_verum_corpus.mp3",
+			"make_public": true
+		},
+		{
+			"title": "God So Loved the World",
+			"filename": "god_so_loved_the_world.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Christ the Lord Is Risen Today",
+			"filename": "christ_the_lord_is_risen_today.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lux æterna",
+			"filename": "lux_aeterna.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Final Symphonie No. 1, Op. 14",
+			"filename": "final_symphonie.mp3",
+			"make_public": false
+		},
+		{
+			"title": "His Eye Is on the Sparrow",
+			"filename": "his_eye_is_on_the_sparrow.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Wade in the Water",
+			"filename": "wade_in_the_water.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Childʼs Prayer",
+			"filename": "a_childs_prayer.mp3",
+			"make_public": true
+		}
+	]},
+
+
+	{ 
+	"playlist_name": "2018 Christmas Concert",
+	"date": "2018-12-16",
+	"folder": "2018_christmas",
+	"program": "2018_christmas.html",
+	"download": "2018_christmas.zip",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Sing We Now of Christmas",
+			"filename": "sing_we_now_of_christmas.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Wohl mir, dass ich Jesum habe",
+			"filename": "wohl_mir_dass_ich_jesum_habe.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Veni, veni, Emmanuel",
+			"filename": "veni_veni_emmanuel.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Angelus ad virginem",
+			"filename": "angelus_ad_virginem.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Ave Maria",
+			"filename": "ave_maria.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lo, How a Rose E’erblooming",
+			"filename": "lo_how_a_rose_eerblooming.mp3",
+			"make_public": false
+		},
+		{
+			"title": "What Child is This?",
+			"filename": "what_child_is_this.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Mariä Wiegenlied",
+			"filename": "maria_wiegenlied.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Nativity Carol",
+			"filename": "nativity_carol.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Rise Up, Shepherd, and Follow",
+			"filename": "rise_up_shepherd_and_follow.mp3",
+			"make_public": true
+		},
+		{
+			"title": "While Shepherds Watched",
+			"filename": "while_shepherds_watched.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Serenity (O magnum mysterium)",
+			"filename": "serenity.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Caroling, Caroling",
+			"filename": "caroling_caroling.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Carol of the Bells",
+			"filename": "carol_of_the_bells.mp3",
+			"make_public": true
+		},
+		{
+			"title": "We Three Kings",
+			"filename": "we_three_kings.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Throw the Yule Log On, Uncle John",
+			"filename": "throw_the_yule_log_on_uncle_john.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Sleigh Ride",
+			"filename": "sleigh_ride.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Once in Royal David’s City",
+			"filename": "once_in_royal_davids_city.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Good King Wenceslas",
+			"filename": "good_king_wenceslas.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The First Noel",
+			"filename": "the_first_noel.mp3",
+			"make_public": true
+		}
+	]},
+
+
+	{ 
+	"playlist_name": "2018 Fall Concert",
+	"date": "2018-10-13",
+	"folder": "2018_fall",
+	"program": "2018_fall.pdf",
+	"download": "2018_fall.zip",
+	"photo": "",
+	"video": "",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Rise Up Early in the Morning",
+			"filename": "rise_up_early_in_the_morning.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Morning Trumpet",
+			"filename": "the_morning_trumpet.mp3",
+			"make_public": true
+		},
+		{
+			"title": "If You Were Coming in the Fall",
+			"filename": "if_you_were_coming_in_the_fall.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Jabberwocky",
+			"filename": "jabberwocky.mp3",
+			"make_public": true
+		},
+		{
+			"title": "For Thy Sweet Love",
+			"filename": "for_thy_sweet_love.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Ave verum corpus, K. 618",
+			"filename": "ave_verum_corpus_k_618.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Fair Phyllis",
+			"filename": "fair_phyllis.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Cantique de Jean Racine, Op. 11",
+			"filename": "cantique_de_jean_racine_op_11.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Pythagorean Theorem",
+			"filename": "pythagorean_theorem.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Trigonometric Functions",
+			"filename": "trigonometric_functions.mp3",
+			"make_public": true
+		},
+		{
+			"title": "New Math",
+			"filename": "new_math.mp3",
+			"make_public": false
+		},
+		{
+			"title": "The Quadratic Formula",
+			"filename": "the_quadratic_formula.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Eve’s Confession",
+			"filename": "eves_confession.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Letter from Sullivan Ballou",
+			"filename": "a_letter_from_sullivan_ballou.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Flanders Fields",
+			"filename": "flanders_fields.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Geographical Fugue",
+			"filename": "geographical_fugue.mp3",
+			"make_public": true
+		},
+		{
+			"title": "I’m a Train",
+			"filename": "im_a_train.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Star",
+			"filename": "the_star.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Elements",
+			"filename": "the_elements.mp3",
+			"make_public": false
+		},
+		{
+			"title": "The Book Report",
+			"filename": "the_book_report.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Words",
+			"filename": "words.mp3",
+			"make_public": true
+		}
+	]},
+
+	{ 
+	"playlist_name": "2018 Spring Concert",
+	"date": "2018-04-15",
+	"folder": "2018_spring",
+	"program": "2018_spring.html",
+	"download": "2018_spring.zip",
+	"photo": "",
+	"video": "https://www.youtube.com/watch?v=Mf8DgFqh0KY&t=6s",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Fight the Good Fight",
+			"filename": "fight_the_good_fight.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Song of Creation",
+			"filename": "song_of_creation.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Estrela é lua nova",
+			"filename": "estrela_e_lua_nova.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Open Thou Mine Eyes",
+			"filename": "open_thou_mine_eyes.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Consecration (Take My Life)",
+			"filename": "take_my_life.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lord, Make Me an Instrument of Thy Peace",
+			"filename": "lord_make_me_an_instrument_of_thy_peace.mp3",
+			"make_public": true
+		},
+		{
+			"title": "At the Round Earth’s Imagined Corners",
+			"filename": "at_the_round_earths_imagined_corners.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Because I Have Been Given Much",
+			"filename": "because_i_have_been_given_much.mp3",
+			"make_public": true
+		},
+		{
+			"title": "i thank You God",
+			"filename": "i_thank_you_god.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Springdans fra Vestfold",
+			"filename": "springdans_fra_vestfold.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Selections from Dichterliebe",
+			"filename": "dichterliebe.mp3",
+			"make_public": false
+		},
+		{
+			"title": "My Spirit Sang All Day",
+			"filename": "my_spirit_sang_all_day.mp3",
+			"make_public": true
+		},
+		{
+			"title": "He is Risen!",
+			"filename": "he_is_risen.mp3",
+			"make_public": false
+		},
+		{
+			"title": "None Other Lamb",
+			"filename": "none_other_lamb.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Were You There",
+			"filename": "were_you_there.mp3",
+			"make_public": false
+		},
+		{
+			"title": "When Mary thro’ the Garden Went",
+			"filename": "when_mary_thro_the_garden_went.mp3",
+			"make_public": false
+		},
+		{
+			"title": "How Can I Keep from Singing",
+			"filename": "how_can_i_keep_from_singing.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Irish Blessing",
+			"filename": "irish_blessing.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
+	"playlist_name": "2017 Christmas Concert",
+	"date": "2017-12-16",
+	"folder": "2017_christmas",
+	"program": "2017_christmas.html",
+	"download": "2017_christmas.zip",
+	"photo": "",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "O Come, All Ye Faithful",
+			"filename": "o_come_all_ye_faithful.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Dadme albricias, hijos d’Eva",
+			"filename": "dadme_albricias_hijos_deva.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A la nanita nana",
+			"filename": "a_la_nanita_nana.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Riu, riu, chiu",
+			"filename": "riu_riu_chiu.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Spotless Rose",
+			"filename": "a_spotless_rose.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Away in a Manger",
+			"filename": "away_in_a_manger.mp3",
+			"make_public": true
+		},
+		{
+			"title": "This Little Babe",
+			"filename": "this_little_babe.mp3",
+			"make_public": true
+		},
+		{
+			"title": "What Child Is This?",
+			"filename": "what_child_is_this.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Deck the Halls (in 7/8)",
+			"filename": "deck_the_halls.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Wexford Carol",
+			"filename": "wexford_carol.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Sussex Carol",
+			"filename": "sussex_carol.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Joy to the World",
+			"filename": "joy_to_the_world.mp3",
+			"make_public": false
+		},
+		{
+			"title": "I Wonder as I Wander",
+			"filename": "i_wonder_as_i_wander.mp3",
+			"make_public": true
+		},
+		{
+			"title": "O Light of Life",
+			"filename": "o_light_of_life.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lux aurumque",
+			"filename": "lux_aurumque.mp3",
+			"make_public": true
+		},
+		{
+			"title": "It’s Beginning to Look like Christmas",
+			"filename": "its_beginning_to_look_like_christmas.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Sleigh Ride",
+			"filename": "sleigh_ride.mp3",
+			"make_public": false
+		},
+		{
+			"title": "The Twelve Days of Christmas",
+			"filename": "the_twelve_days_of_christmas.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Silent Night",
+			"filename": "silent_night.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
+	"playlist_name": "2017 Fall Concert",
+	"date": "2017-10-14",
+	"folder": "2017_fall",
+	"program": "2017_fall.html",
+	"download": "2017_fall.zip",
+	"photo": "",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "Pure Imagination",
+			"filename": "pure_imagination.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Banquet Fugue",
+			"filename": "banquet_fugue.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Mashed Potato/Love Song",
+			"filename": "mashed_potato_love_song.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Chili Con Carne",
+			"filename": "chili_con_carne.mp3",
+			"make_public": true
+		},
+		{
+			"title": "The Little Horses",
+			"filename": "the_little_horses.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Children’s Letters to God",
+			"filename": "childrens_letters_to_god.mp3",
+			"make_public": true
+		},
+		{
+			"title": "A Child’s Prayer",
+			"filename": "childs_prayer.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Devoted to You",
+			"filename": "devoted_to_you.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Beati Omnes",
+			"filename": "beati_omnes.mp3",
+			"make_public": true
+		},
+		{
+			"title": "O salutaris Hostia",
+			"filename": "o_salutaris_hostia.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Stay Awake",
+			"filename": "stay_awake.mp3",
+			"make_public": false
+		},
+		{
+			"title": "Animal Crackers, Vol. I",
+			"filename": "animal_crackers.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Lullaby (Goodnight, My Angel)",
+			"filename": "lullaby.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Homeward Bound",
+			"filename": "homeward_bound.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Blessings",
+			"filename": "blessings.mp3",
+			"make_public": true
+		},
+		{
+			"title": "O What Songs of the Heart",
+			"filename": "o_what_songs_of_the_heart.mp3",
+			"make_public": true
+		},
+		{
+			"title": "Seal Lullaby",
+			"filename": "seal_lullaby.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
+	"playlist_name": "2017 Convocation",
+	"date": "2017-10-05",
+	"folder": "2017_convocation",
+	"program": "",
+	"download": "2017_convocation.zip",
+	"photo": "mayfield_singers_portrait_Oct2017_l.jpg",
+	"invitation": "",
+	"songs": [
+		{
+			"title": "O salutaris Hostia",
+			"filename": "o_salutaris_hostia.mp3",
+			"make_public": true
+		}
+	]},
+	
+	{ 
 	"playlist_name": "2017 Spring Concert",
 	"date": "2017-04-08",
 	"folder": "2017_spring",
 	"program": "2017_spring.html",
+	"download": "2017_spring.zip",
 	"photo": "",
+	"invitation": "",
 	"songs": [
 		{
 			"title": "Laudate Nomen",
@@ -89,7 +968,8 @@
 	"date": "2016-12-17",
 	"folder": "2016_christmas",
 	"program": "2016_christmas.html",
-	"photo": "",
+	"download": "2016_christmas.zip",
+	"photo": "mayfield_singers_portrait_Dec2016_l.jpg",
 	"songs": [
 		{
 			"title": "Corde natus ex parentis",
@@ -193,6 +1073,7 @@
 	"date": "2016-10-09",
 	"folder": "2016_fall",
 	"program": "2016_fall.html",
+	"download": "2016_fall.zip",
 	"photo": "",
 	"songs": [
 		{
@@ -282,6 +1163,7 @@
 	"date": "2016-02-13",
 	"folder": "2016_spring",
 	"program": "2016_spring.pdf",
+	"download": "2016_spring.zip",
 	"photo": "",
 	"songs": [
 		{
@@ -356,7 +1238,8 @@
 	"date": "2015-12-13",
 	"folder": "2015_christmas",
 	"program": "2015_christmas.pdf",
-	"photo": "",
+	"download": "2015_christmas.zip",
+	"photo": "mayfield_singers_portrait_Dec2015_l.jpg",
 	"songs": 
 		[{
 			"title": "The Holly and the Ivy",
@@ -455,6 +1338,7 @@
 	"date": "",
 	"folder": "2015_fall",
 	"program": "",
+	"download": "2015_fall.zip",
 	"photo": "",
 	"songs": 
 		[{

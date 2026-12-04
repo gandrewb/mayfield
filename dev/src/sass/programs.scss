@@ -55,6 +55,17 @@ strong {
 	font-size: 12pt;
 }
 
+.row {
+	display: flex;
+	justify-content: space-between;
+}
+.column_2 {
+	width: 49%;
+}
+.column_3 {
+	width: 31.5%;
+}
+
 .mayfield_logo {
 	max-width: 3in;
 	margin: -10px 0 40px -5px;
@@ -97,19 +108,11 @@ h1{
 		margin-bottom: .75em;
 		border-bottom: solid 1px #444;
 	}
-	
-	.row {
-		display: flex;
-		justify-content: space-between;
-	}
-	.column_2 {
-		width: 49%;
-	}
-	.column_3 {
-		width: 31.5%;
-	}
 	.lyric_title {
 		margin-bottom: .3em;
+	}
+	.lyric_verse {
+		margin-bottom: .5em;
 	}
 	.lyrics {
 		margin-bottom: 1.5em;
@@ -128,7 +131,7 @@ h1{
 			font-style: italic;
 			font-size: .75em;
 			display: block;
-			margin-bottom: .5em;
+			margin-bottom: .35em;
 		}
 	}
 	.attributions {
@@ -137,6 +140,10 @@ h1{
 	.performers {
 		margin-top: .3em;
 		font-style: italic;
+	}
+	
+	.lyric_title {
+		margin-top: .8em;
 	}
 }
 
@@ -188,5 +195,8 @@ h1{
 		.column_3 {
 			width: 100%;
 		}
+	}
+	.hide-on-small {
+		display: none;
 	}
 }

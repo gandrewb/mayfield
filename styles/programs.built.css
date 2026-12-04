@@ -25,6 +25,12 @@ strong { font-weight: 400; }
 
 .large_body { font-size: 12pt; }
 
+.row { display: -ms-flexbox; display: flex; -ms-flex-pack: justify; justify-content: space-between; }
+
+.column_2 { width: 49%; }
+
+.column_3 { width: 31.5%; }
+
 .mayfield_logo { max-width: 3in; margin: -10px 0 40px -5px; }
 
 h1 { font-size: 24pt; font-weight: 900; margin-bottom: .2em; }
@@ -34,17 +40,16 @@ h1 time { display: inline-block; font-size: 73%; }
 
 .song_set { margin-top: 2em; }
 .song_set h2 { font-size: 13pt; font-weight: 700; text-transform: uppercase; letter-spacing: .15em; padding-bottom: .4em; margin-bottom: .75em; border-bottom: solid 1px #444; }
-.song_set .row { display: -ms-flexbox; display: flex; -ms-flex-pack: justify; justify-content: space-between; }
-.song_set .column_2 { width: 49%; }
-.song_set .column_3 { width: 31.5%; }
 .song_set .lyric_title { margin-bottom: .3em; }
+.song_set .lyric_verse { margin-bottom: .5em; }
 .song_set .lyrics { margin-bottom: 1.5em; }
 
 .song { margin-bottom: 1em; }
 .song h3 { font-weight: 400; font-size: 13pt; line-height: 1.1; }
-.song h3 span.collection { font-style: italic; font-size: .75em; display: block; margin-bottom: .5em; }
+.song h3 span.collection { font-style: italic; font-size: .75em; display: block; margin-bottom: .35em; }
 .song .attributions { margin-top: .1em; }
 .song .performers { margin-top: .3em; font-style: italic; }
+.song .lyric_title { margin-top: .8em; }
 
 .roster { margin-top: 3em; }
 .roster table { border-collapse: collapse; }
@@ -58,6 +63,7 @@ h1 time { display: inline-block; font-size: 73%; }
 @media screen and (max-width: 8in) { body { padding: 4em 2em; }
   svg { top: .025em; } }
 @media screen and (max-width: 5.5in) { .song_set .row { display: block; }
-  .song_set .column_2, .song_set .column_3 { width: 100%; } }
+  .song_set .column_2, .song_set .column_3 { width: 100%; }
+  .hide-on-small { display: none; } }
 
 
