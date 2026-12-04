@@ -2,3 +2,6 @@ dev/node_modules
 dev/.sass-cache
 scripts/stripe_config.php
 audio/*/*.mp3
+audio/*/*.zip
+.DS_Store
+__pycache__/
