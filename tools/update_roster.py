@@ -28,6 +28,8 @@ ALIAS = {
     "Stacy LeSueur": "Stacy LeSueur Belding",
     "Annie Rasmussen Wiederhold": "Annie Rasmussen",
 }
+# People to leave off the alumni list entirely.
+OMIT = {"Brian Spencer"}
 # Years the choir had no season at all; tenure ranges bridge across these.
 HIATUS_YEARS = {2020, 2023, 2024}
 PARTS = ["Soprano", "Alto", "Tenor", "Bass"]
@@ -136,7 +138,7 @@ def main():
     active_years = set().union(*years.values()) | set().union(*(e[0] for e in existing.values()))
     alumni = {}
     for name in set(years) | set(existing):
-        if name in current_names:
+        if name in current_names or name in OMIT:
             continue
         ys = years.get(name, set()) | existing.get(name, (set(), ""))[0]
         alumni[name] = (format_tenure(ys, active_years), existing.get(name, (set(), ""))[1])
