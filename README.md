@@ -13,12 +13,14 @@ server and refuses to deploy if someone has changed the site over FTP since.
 |---|---|
 | `index.html` | The whole homepage: upcoming events, singers, alumni, footer |
 | `programs/YYYY_season.html` | Concert programs (printed and linked from the site) |
-| `audio/library.json` | Concert list for the "Recordings" player: each concert's songs, program, video |
+| `audio/library.json` | Concert list for the "Past Concerts" section: each concert's songs, program, photo, video, and "what we sang" for concerts without recordings |
 | `audio/<concert>/*.mp3, *.zip` | Recordings. **On the server only, not in git** (2 GB) |
 | `imgs/`, `styles/`, `scripts/` | Assets. `*.built.css/js` are the served files |
+| `styles/past-concerts.css`, `scripts/past-concerts.js` | The Past Concerts section (year index, concert card, mini-player). Hand-written, not part of the gulp build. Bump the `?v=` on both in `index.html` when you change them |
 | `scripts/stripe*.php` | Donation form backend. `stripe_config.php` holds the Stripe key and exists **only on the server** |
 | `dev/` | Andy's 2016–17 Sass/JS sources and gulp build. Stale: the `.built` files were edited after it, so don't rebuild from it without diffing first. Never deployed |
 | `tools/update_roster.py` | Regenerates The Singers and Alumni on `index.html` from the programs |
+| `tools/build_repertoire.py` | Copies song titles and composers from a program into `library.json` for concerts without recordings |
 | `deploy.sh` | FTP deploy (see below) |
 
 ## Preview locally
@@ -28,9 +30,10 @@ python3 -m http.server 8000      # from this directory
 open http://localhost:8000/
 ```
 
-The Recordings player loads `/audio/library.json`. Song playback won't work
-locally because the MP3s aren't in git, but the concert list and program links
-will.
+The Past Concerts section loads `/audio/library.json`. Songs stream from the
+live site (`https://mayfieldsingers.org/audio/`), so playback works locally
+too, as long as the recordings are already uploaded. Link to a concert with
+`/#past-concerts/<id>` (the folder name, e.g. `2019_spring`).
 
 ## Deploy
 
@@ -131,5 +134,13 @@ a year, add it to `HIATUS_YEARS` so tenures don't get split.
 
 Add the concert to the top of `audio/library.json`, with
 `"program": "2027_christmas.html"` and `"songs": []` if there are no
-recordings yet. It then shows in the Recordings list with a link to the
-program.
+recordings yet. Then run
+
+```sh
+python3 tools/build_repertoire.py
+```
+
+which copies the program's song list into the entry, so its card in Past
+Concerts shows what we sang plus a Program button. Once recordings are
+uploaded, fill in `"folder"` and `"songs"`; the card switches to playable
+songs.

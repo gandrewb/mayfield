@@ -1,0 +1,162 @@
+/* Past Concerts section on the home page: year index, inline concert card,
+   sticky mini-player. Palette: Crimson #850F17, Red #D94A4A, Charcoal #323232.
+   Hand-written (not part of the gulp build); bump ?v= in index.html when it changes. */
+
+:root {
+	--maroon: #850f17;
+	--maroon-dk: #650b11;
+	--hair: rgba(133, 15, 23, .15);
+	--tint: rgba(133, 15, 23, .03);
+	--tint2: rgba(133, 15, 23, .07);
+	--muted: #666;
+}
+
+/* the white card used by the existing player and the donation widget */
+.ms-card { background: #fff; border-radius: 8px; box-shadow: 0 0 35px rgba(0, 0, 0, .1); overflow: hidden; }
+
+/* song list */
+.ms-songs { margin: 0; padding: 0; }
+.ms-songs li {
+	position: relative; list-style: none; cursor: pointer;
+	padding: .4em 2.4em .5em 1em; line-height: 1.2; font-size: .8em;
+	border-bottom: solid 1px var(--hair); break-inside: avoid;
+	white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.ms-songs li > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.ms-songs li:hover { background: var(--tint); }
+.ms-songs li:after {
+	font-family: "fontello"; content: "\f00f"; position: absolute; right: 1em; top: 50%;
+	transform: translateY(-50%); font-size: .75em; color: #999;
+}
+.ms-songs li:hover:after { color: #000; }
+.ms-songs li.playing { color: var(--maroon); font-weight: 400; }
+.ms-songs li.playing:after { content: "\f00e"; color: var(--maroon); }
+.ms-songs li.playing.paused:after { content: "\f00f"; }
+.ms-songs li:focus-visible { outline: 2px solid var(--maroon); outline-offset: -2px; }
+.ms-progress { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--maroon); transition: width .25s linear; }
+/* lightbox for portrait photos */
+.ms-lightbox { position: fixed; inset: 0; z-index: 200; background: rgba(0, 0, 0, .75); display: flex; align-items: center; justify-content: center; opacity: 0; pointer-events: none; transition: opacity .3s; }
+.ms-lightbox.visible { opacity: 1; pointer-events: auto; }
+.ms-lightbox img { max-width: 92vw; max-height: 86vh; border-radius: .5em; box-shadow: 0 5px 25px rgba(0, 0, 0, .5); }
+.ms-lightbox-close { position: absolute; top: 0; left: 0; background: none; font-size: 3rem; line-height: 1; padding: .3em .45em; }
+
+/* ---- index: one line per year, read left→right in date order ---- */
+.ix { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); column-gap: 3em; }
+.ix-row { display: flex; align-items: baseline; gap: 1em; padding: .45em 0; border-bottom: solid 1px var(--hair); }
+.ix-y { font-weight: 400; letter-spacing: .12em; width: 3.3em; flex: none; font-size: .85em; }
+.ix-cs { display: flex; flex-wrap: wrap; gap: .15em 1.25em; font-size: .8em; }
+.ix-c { all: unset; cursor: pointer; color: #222; padding: .45em .35em; margin: -.45em -.35em; border-radius: 3px; text-decoration: underline; text-decoration-color: transparent; transition: color .15s, text-decoration-color .15s; text-underline-offset: .28em; }
+@media (hover: hover) { .ix-c:hover { color: var(--maroon); text-decoration-color: currentColor; } }
+.ix-c[aria-expanded="true"] { color: var(--maroon); font-weight: 400; text-decoration-color: currentColor; text-decoration-thickness: 2px; }
+.ix-c.has-playing:after { content: " \266A"; color: var(--maroon); }
+.ix-c:focus-visible { outline: 2px solid var(--maroon); outline-offset: 0; }
+.ix-row.pair-open { border-bottom-color: transparent; }
+
+/* ---- inline card ---- */
+.cd { grid-column: 1 / -1; margin: .9em 0 1.1em; position: relative; overflow: visible; }
+.cd:before { content: ""; position: absolute; top: -8px; left: var(--caret, 40px); width: 16px; height: 16px; margin-left: -8px; background: #fff; transform: rotate(45deg); box-shadow: -4px -4px 10px rgba(0,0,0,.05); border-radius: 2px 0 0 0; }
+.cd.swap:before { transition: left .24s cubic-bezier(.215,.61,.355,1); }   /* caret glides only when switching within a line */
+.cd-in { position: relative; background: #fff; border-radius: 8px; overflow: hidden; }
+.cd-head { position: relative; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: .5em 1.5em; padding: .8em 3.4em .8em 1.2em; border-bottom: solid 1px var(--hair); min-height: 2.2em; }
+.cd-head h3 { margin: 0; font-size: .8em; color: var(--maroon); display: inline; }
+.cd-head h3:focus { outline: none; }
+.cd-head h3:focus-visible { outline: 2px solid var(--maroon); outline-offset: 3px; }
+.cd-head time { font-size: .65em; color: var(--muted); margin-left: .6em; white-space: nowrap; }
+.cd-close { all: unset; position: absolute; right: 0; top: 50%; transform: translateY(-50%); width: 44px; height: 44px; text-align: center; line-height: 44px; cursor: pointer; color: #777; font-size: 26px; }
+.cd-close:hover { color: #000; }
+.cd-close:focus-visible { outline: 2px solid var(--maroon); outline-offset: -6px; }
+/* song + repertoire lists: thin detached rules like the index rows above,
+   inset to the title's edge, a gap between columns, no vertical dividers */
+.cd .ms-songs, .cd .rep { padding: .3em 1.2em; column-gap: 2.5em; }
+/* the last song in each column has no rule; the card edge closes it */
+.cd .ms-songs li.col-end, .cd .rep li.col-end { border-bottom-color: transparent; }
+.cd .ms-songs li { padding: .7em 2.2em .7em 0; }
+.cd .ms-songs li:after { right: .25em; }
+.cd .ms-songs li:hover { background: none; color: var(--maroon); }
+.cd .ms-progress { height: 2px; bottom: -1px; }
+.cd .ms-songs li:focus-visible { outline-offset: 2px; border-radius: 2px; }
+.cd .ms-songs.c2 { columns: 2; }
+.cd .ms-songs.c3 { columns: 3; }
+
+/* card actions: Program / Photo / Video, same set on every card */
+.cd-acts { display: flex; flex-wrap: wrap; gap: .5em; }
+.cd-act { box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center; gap: .55em; min-height: 2.3em; padding: 0 1.05em; border: solid 1px var(--maroon); border-radius: .25em; font-size: .62em; font-weight: 400; letter-spacing: .1em; text-transform: uppercase; text-decoration: none; white-space: nowrap; color: var(--maroon); background: #fff; transition: background-color .15s, color .15s; }
+.cd-act:before { font-size: 1.1em; margin: 0; letter-spacing: 0; }
+.cd-act.primary { background: var(--maroon); color: #fff; }
+.cd-act:hover { background: var(--tint2); color: var(--maroon-dk); text-decoration: none; }
+.cd-act.primary:hover { background: var(--maroon-dk); border-color: var(--maroon-dk); color: #fff; }
+.cd-act:focus-visible { outline: 2px solid var(--maroon); outline-offset: 2px; }
+/* program-only notice: a small hairline tag above the repertoire, shrink-wrapped,
+   aligned with the list's left edge; the Crèche variant tints the icon and link Crimson */
+.cd-note { display: flex; align-items: baseline; gap: .55em; width: fit-content; max-width: calc(100% - 3.87em); box-sizing: border-box; margin: 1.1em 1.935em .1em; padding: .38em .95em .42em .8em; border: 1px solid rgba(50,50,50,.18); border-radius: 1em; color: #555; font-size: .62em; font-style: italic; line-height: 1.4; }
+.cd-note i { flex: none; font-style: normal; font-size: .85em; color: var(--muted); }
+.cd-note.link { border-color: var(--hair); }
+.cd-note.link i { color: var(--maroon); }
+.cd-note a { color: var(--maroon); font-weight: 400; text-decoration: underline; text-underline-offset: .2em; text-decoration-color: rgba(133,15,23,.4); }
+.cd-note a:hover { color: var(--maroon-dk); text-decoration-color: currentColor; }
+.cd-note a:focus-visible { outline: 2px solid var(--maroon); outline-offset: 2px; border-radius: 2px; }
+.rep { margin: 0; }
+.rep.c2 { columns: 2; } .rep.c3 { columns: 3; }
+.rep li { list-style: none; break-inside: avoid; padding: .7em 0 .75em; border-bottom: 1px solid var(--hair); font-size: .72em; line-height: 1.25; color: #333; }
+.rep li small { display: block; font-size: .78em; color: var(--muted); margin-top: .1em; }
+
+/* ---- sticky mini-player (palette: Charcoal #323232, Red #D94A4A accent) ---- */
+.ms-active body { padding-bottom: 56px; }
+.mp { --mp-bg: #323232; --mp-accent: #d94a4a; position: fixed; left: 0; right: 0; bottom: 0; z-index: 99; background: var(--mp-bg); color: #fff; transform: translateY(110%); visibility: hidden; transition: transform .35s cubic-bezier(.215,.61,.355,1), visibility 0s .35s; box-shadow: 0 -4px 20px rgba(0,0,0,.25); }
+.ms-active .mp { transform: none; visibility: visible; transition-delay: 0s; }
+.mp-bar { position: absolute; top: 0; left: 0; right: 0; height: 3px; background: rgba(255,255,255,.15); cursor: pointer; }
+.mp-bar:before { content: ""; position: absolute; left: 0; right: 0; top: -8px; height: 19px; }
+.mp-bar:hover { height: 5px; }
+.mp-bar:focus { outline: none; }
+.mp-bar:focus-visible { height: 6px; outline: 2px solid #fff; outline-offset: 2px; }
+.mp-bar i { display: block; height: 100%; width: 0; background: var(--mp-accent); transition: width .25s linear; }
+.mp-in { max-width: 1350px; margin: 0 auto; padding: 10px 75px; display: flex; align-items: center; gap: 14px; font-size: 15px; }
+.mp button { all: unset; cursor: pointer; font-family: fontello; width: 36px; height: 36px; line-height: 36px; text-align: center; border-radius: 50%; color: #fff; flex: none; }
+.mp button:hover { background: rgba(255,255,255,.12); }
+.mp button:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+.mp .mp-pp { background: #fff; color: var(--mp-bg); }
+.mp .mp-pp:hover { background: #fff; box-shadow: 0 0 0 3px rgba(255,255,255,.25); }
+.mp .mp-pp:before { content: "\f00f"; }
+.ms-playing .mp .mp-pp:before { content: "\f00e"; }
+.mp .mp-txt { font-family: inherit; width: auto; height: auto; line-height: 1.25; text-align: left; border-radius: 4px; flex: 1; min-width: 0; }
+.mp .mp-txt:hover { background: none; }
+.mp-txt b { display: block; font-weight: 400; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mp-txt > span { font-size: 12px; opacity: .75; display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mp-time { font-size: 12px; opacity: .75; font-variant-numeric: tabular-nums; }
+.mp .mp-x { font-family: inherit; font-size: 24px; opacity: .75; }
+
+@media (prefers-reduced-motion: reduce) {
+	.mp, .mp-bar i, .ms-progress, .cd-act { transition: none; }
+}
+
+@media (max-width: 979px) {
+	.ix { column-gap: 1.6em; }
+	.ix-row { gap: .7em; }
+	.ix-cs { gap: .15em .9em; }
+	.cd .ms-songs.c3, .rep.c3 { columns: 2; }
+	.mp-in { padding: 10px 50px; }
+}
+@media (max-width: 749px) {
+	.ix { grid-template-columns: minmax(0,1fr); }
+	.ix-row { min-height: 44px; box-sizing: border-box; align-items: center; padding: .3em 0; }
+	.ix-cs { gap: 0 1em; }
+	.ix-c { padding: .8em .45em; margin: -.8em -.45em; }
+	.cd .ms-songs.c2, .cd .ms-songs.c3, .rep.c2, .rep.c3 { columns: 1; }
+	.cd .ms-songs, .cd .rep { padding: .2em 1em; }
+	.cd .ms-songs li { min-height: 44px; box-sizing: border-box; display: flex; align-items: center; padding-top: .5em; padding-bottom: .5em; }
+	.cd .ms-songs li > span { min-width: 0; }
+	.cd-note { font-size: .72em; margin: 1em 1.389em .1em; max-width: calc(100% - 2.78em); }
+	.cd-head { padding: .75em 3em .75em 1em; }
+	.cd-close { top: 0; transform: none; }
+	.cd-head h3, .cd-head time { display: block; margin: 0; }
+	.cd-head time { margin-top: .25em; }
+	/* actions get their own full-width row under the title: equal thirds, 44px tall */
+	.cd-acts { flex: 1 0 100%; margin: .35em -2em .15em 0; gap: .5em; }
+	.cd-act { flex: 1 1 0; max-width: calc((100% - 1em) / 3); min-width: 0; min-height: 44px; padding: 0 .4em; }
+	.mp-in { padding: 9px 12px; gap: 8px; }
+	.mp-time { display: none; }
+}
+@media (max-width: 359px) {
+	.cd-act { letter-spacing: .04em; gap: .35em; padding: 0 .25em; }
+}
+

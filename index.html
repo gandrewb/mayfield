@@ -13,6 +13,7 @@
 	<link rel="apple-touch-icon-precomposed" href="apple-touch-icon.png">
 	
 	<link rel="stylesheet" href="/styles/mayfield.built.css" />
+	<link rel="stylesheet" href="/styles/past-concerts.css?v=20261207" />
 	
 	<title>Mayfield Singers</title>
 </head>
@@ -87,15 +88,12 @@
 	
 	
 	
-	<section class="section-samples">
+	<section class="section-past" id="past-concerts" aria-labelledby="past-h">
 		<div class="content">
 			
-			<h2>Recordings</h2>
+			<h2 id="past-h">Past Concerts</h2>
 			
-			<div id="audio_player" class="audio_player">
-				<ul class="playlists" data-playlist-container></ul>
-				<div class="songs" data-song-container></div>
-			</div>
+			<div class="ix" id="ix"></div>
 		
 		</div>
 	</section>
@@ -254,8 +252,22 @@
 	</aside>
 
 
+	<div class="mp" role="region" aria-label="Now playing">
+		<div class="mp-bar" id="mp-bar" role="slider" tabindex="0" aria-label="Seek" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i data-now-progress></i></div>
+		<div class="mp-in">
+			<button data-ms="prev" aria-label="Previous song">&#xf011;</button>
+			<button class="mp-pp" data-ms="toggle" aria-label="Play"></button>
+			<button data-ms="next" aria-label="Next song">&#xf010;</button>
+			<button class="mp-txt" id="mp-open" title="Show this concert"><b data-now="title"></b><span>Track <span data-now="track"></span> · <span data-now="concert"></span></span></button>
+			<span class="mp-time" data-now="time"></span>
+			<button class="mp-x" data-ms="stop" aria-label="Stop and close player">&times;</button>
+		</div>
+	</div>
+
+
 	<script src="https://checkout.stripe.com/checkout.js"></script>
 	<script src="/scripts/main.built.js"></script>
+	<script src="/scripts/past-concerts.js?v=20261207"></script>
 
 </body>
 </html>

@@ -156,6 +156,8 @@ var main = {
 
 
 	load_playlists: function() {
+		// the home page's Past Concerts section (scripts/past-concerts.js) replaced this player
+		if(!document.getElementById('audio_player')) return;
 		this.ajax({
 			url: '/audio/library.json',
 			type: 'GET',
