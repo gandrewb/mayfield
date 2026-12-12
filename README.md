@@ -114,6 +114,16 @@ Also bump the year in the footer copyright.
 3. Preview at `http://localhost:8000/programs/2027_christmas.html`. Print from
    the browser for the paper copy. `styles/programs.built.css` has the print
    styles.
+4. Door sign: make the QR code, then open
+   `http://localhost:8000/programs/door.html?program=2027_christmas` and print
+   (one black & white letter page).
+
+   ```sh
+   qrencode -t SVG -l M -m 0 --svg-path -o imgs/qr/2027_christmas.svg \
+     "https://mayfieldsingers.org/programs/2027_christmas.html"
+   sed -i '' -E -e 's/width="[0-9.]+cm" height="[0-9.]+cm" /shape-rendering="crispEdges" /' \
+     -e 's/preserveAspectRatio="none"/preserveAspectRatio="xMidYMid meet"/' imgs/qr/2027_christmas.svg
+   ```
 
 ### Update the singers and alumni
 

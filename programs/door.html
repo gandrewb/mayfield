@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<title>Mayfield Singers – Door Sign</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<meta name="robots" content="noindex">
+	<link rel="stylesheet" href="/styles/programs.built.css">
+	<!--
+		Door sign: one black & white letter page with the house rules and a QR code to the program.
+		  /programs/door.html?program=2026_christmas
+		The QR code is /imgs/qr/<program>.svg; make it with:
+		  qrencode -t SVG -l M -m 0 --svg-path -o imgs/qr/<program>.svg "https://mayfieldsingers.org/programs/<program>.html"
+		  sed -i '' -E -e 's/width="[0-9.]+cm" height="[0-9.]+cm" /shape-rendering="crispEdges" /' -e 's/preserveAspectRatio="none"/preserveAspectRatio="xMidYMid meet"/' imgs/qr/<program>.svg
+	-->
+	<style>
+		@page { size: letter; margin: 0; }
+		* { box-sizing: border-box; }
+		html, body { margin: 0; padding: 0; background: #e9e9e9; }
+		body { font-family: 'Lato', 'Helvetica Neue', sans-serif; color: #000; }
+
+		.sheet { width: 8.5in; height: 11in; margin: .5in auto; background: #fff; box-shadow: 0 2px 14px rgba(0,0,0,.15);
+			padding: 1in .75in; display: flex; flex-direction: column; align-items: center; justify-content: space-between;
+			text-align: center; overflow: hidden; }
+		.logo { width: 2.9in; }
+		.rules { font-size: 18pt; font-weight: 300; line-height: 1.45; margin: 0; max-width: 5.6in; text-wrap: balance; }
+		.notes { display: grid; gap: .3in; justify-items: center; }
+		.card { width: 3.2in; border: 4px solid #000; border-radius: .28in; overflow: hidden; }
+		.qr { display: block; width: 100%; height: auto; aspect-ratio: 1; padding: .28in .28in .22in; }
+		.label { background: #000; color: #fff; font-weight: 400; font-size: 15pt; letter-spacing: .12em; padding: .12in 0 .14in;
+			-webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+		.print { position: fixed; top: 12px; right: 12px; font: 14px 'Lato', sans-serif; border: 1px solid #000; background: #fff;
+			border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+
+		@media print {
+			html, body { background: #fff; }
+			.print { display: none; }
+			.sheet { margin: 0; box-shadow: none; }
+		}
+	</style>
+</head>
+<body>
+
+	<button type="button" class="print" onclick="print()">Print</button>
+
+	<main class="sheet">
+		<img class="logo" src="/imgs/logos/Mayfield_Logo_v_bw.svg" alt="Mayfield Singers">
+		<div class="notes">
+			<p class="rules">Please silence your phones and only applaud or enter &amp; exit the hall between sets. Thank&nbsp;you!</p>
+			<p class="rules">Restrooms are available in the stake center.</p>
+		</div>
+		<div class="card">
+			<img class="qr" id="qr" alt="QR code for the concert program">
+			<div class="label">SCAN FOR PROGRAM</div>
+		</div>
+	</main>
+
+	<script>
+		var program = (new URLSearchParams(location.search).get('program') || '2026_christmas').replace(/[^\w-]/g, '');
+		document.getElementById('qr').src = '/imgs/qr/' + program + '.svg';
+	</script>
+</body>
+</html>
